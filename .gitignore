@@ -1,0 +1,4 @@
+//ignorar archivos de node modules y archivos de entorno
+node_modules/
+.env
+package-lock.json
