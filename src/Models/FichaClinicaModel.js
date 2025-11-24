@@ -14,6 +14,12 @@ const FichaClinicaSchema = new mongoose.Schema({
   presionArterial: { type: Number, required: true },
   temperatura: { type: Number, required: true },
   frecuenciaCardiaca: { type: Number, required: true },
+  //fecha_edicion con formato DD/MM/YYYY
+  fecha_edicion: {
+    type: String,
+    required: true,
+    default: new Date().toLocaleDateString("es-CL"),
+  },
 });
 
 const FichaClinica = mongoose.model(
